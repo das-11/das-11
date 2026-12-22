@@ -1,90 +1,44 @@
-# Hi, I'm Vishnudas A K 👋
+# Hi, I’m Vishnudas A K 👋
 
-### Aspiring Data Scientist | Machine Learning Enthusiast | Python Developer
+**Aspiring Data Scientist | Machine Learning Enthusiast | Python Developer**
 
-I'm a Statistics student passionate about Data Science, Machine Learning, and Artificial Intelligence. I enjoy exploring data, discovering meaningful insights, and building practical solutions using programming and statistical techniques.
+I’m a BSc Statistics student learning Data Science at Luminar Technolab. I enjoy exploring data, finding meaningful insights and building practical solutions with programming and statistics.
 
-Currently, I'm expanding my knowledge in Machine Learning and AI while working on hands-on projects and strengthening my technical skills.
+🎯 **Looking for a Data Science / Machine Learning internship.**
 
----
+## 📂 Featured Projects
 
-### 🚀 About Me
-
-- 🎓 Pursuing BSc in Statistics.
-- 💻 Learning Data Science at Luminar Technolab.
-- 📊 Interested in Data Science, Machine Learning, and AI.
-- 🌱 Currently learning Machine Learning and Deep Learning.
-- 🔍 Enjoy solving problems through data analysis and statistical thinking.
-- 🎯 Looking for opportunities to learn, grow, and contribute as a Data Science / Machine Learning Intern.
-
----
-
-### 🛠️ Technical Skills
-
-**Programming:** Python, SQL
-
-**Data Analysis:** Pandas, NumPy, Exploratory Data Analysis
-
-**Data Visualization:** Matplotlib, Seaborn, Power BI
-
-**Machine Learning:** Scikit-learn, Regression, Classification, Clustering
-
-**Currently Exploring:** Deep Learning, NLP, Generative AI
-
-**Tools:** Jupyter Notebook, Google Colab, Git, GitHub
-
----
-
-### 📂 Featured Projects
-
-**1. Used Car Price Analysis**
-- Performed EDA on a CarDekho dataset containing 8,128 records.
-- Conducted data cleaning, statistical analysis, and visualization.
+**Used Car Price Analysis**
+- Cleaned, analysed and visualised a CarDekho dataset of 8,128 records.
 - Identified patterns and factors influencing used car prices.
 
-**2. Iris Flower Classification**
-- Developed machine learning classification models.
-- Implemented Logistic Regression and Decision Tree algorithms.
-- Applied feature scaling using StandardScaler.
+**Iris Flower Classification**
+- Built Logistic Regression and Decision Tree classifiers.
+- Applied feature scaling with StandardScaler.
 
-**3. Student Performance Analysis**
-- Explored student academic performance using statistical analysis.
-- Investigated relationships between student grades and other variables.
+**Student Performance Analysis**
+- Used statistical analysis to explore how student grades relate to other variables.
 
----
+## 🛠️ Technical Skills
 
-### 🏆 Certifications & Achievements
+| Area | Skills |
+|---|---|
+| Programming | Python, SQL |
+| Data Analysis | Pandas, NumPy, EDA |
+| Visualization | Matplotlib, Seaborn, Power BI |
+| Machine Learning | Scikit-learn, Regression, Classification, Clustering |
+| Tools | Jupyter Notebook, Google Colab, Git, GitHub |
 
-- Datheon Machine Learning and Data Science Internship – Grade A+ (9.3/10).
-- HackerRank Python (Basic).
-- HackerRank Problem Solving (Intermediate).
+🌱 **Currently learning:** Machine Learning, Deep Learning, NLP and Generative AI
 
----
+## 🏆 Certifications & Achievements
 
-### 📫 Connect With Me
+- Datheon Machine Learning and Data Science Internship: Grade A+ (9.3/10)
+- HackerRank: Python (Basic)
+- HackerRank: Problem Solving (Intermediate)
 
-- LinkedIn: https://www.linkedin.com/in/vishnudasak/
-- GitHub: https://github.com/das-11
+## 📫 Connect With Me
 
----
+[LinkedIn](https://www.linkedin.com/in/vishnudasak/) · [GitHub](https://github.com/das-11)
 
-### 💡 My Goal
-
-To continuously learn, build meaningful projects, and grow into a skilled Data Scientist by combining statistical knowledge, programming, and machine learning.
-
-**"Learning by doing, improving with every project."**
-
-<!--
-**das-11/das-11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Learning by doing, improving with every project.*
