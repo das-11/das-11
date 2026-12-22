@@ -1,10 +1,15 @@
-# Hi, I’m Vishnudas A K 👋
+<h1 align="center">Hi, I’m Vishnudas A K 👋</h1>
 
-**Aspiring Data Scientist | Machine Learning Enthusiast | Python Developer**
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=500&lines=Aspiring+Data+Scientist;Machine+Learning+Enthusiast;Python+Developer" alt="Aspiring Data Scientist, Machine Learning Enthusiast, Python Developer"/></p>
 
-I’m a BSc Statistics student learning Data Science at Luminar Technolab. I enjoy exploring data, finding meaningful insights and building practical solutions with programming and statistics.
-
-🎯 **Looking for a Data Science / Machine Learning internship.**
+```python
+vishnudas = {
+    "studying": "BSc Statistics",
+    "learning_at": "Luminar Technolab",
+    "exploring": ["Deep Learning", "NLP", "Generative AI"],
+    "open_to": "Data Science / ML internships",
+}
+```
 
 ## 📂 Featured Projects
 
@@ -19,17 +24,29 @@ I’m a BSc Statistics student learning Data Science at Luminar Technolab. I enj
 **Student Performance Analysis**
 - Used statistical analysis to explore how student grades relate to other variables.
 
-## 🛠️ Technical Skills
+## 🛠️ Skills & Tools
 
-| Area | Skills |
-|---|---|
-| Programming | Python, SQL |
-| Data Analysis | Pandas, NumPy, EDA |
-| Visualization | Matplotlib, Seaborn, Power BI |
-| Machine Learning | Scikit-learn, Regression, Classification, Clustering |
-| Tools | Jupyter Notebook, Google Colab, Git, GitHub |
+<p align="center">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="45" height="45" alt="Python" title="Python"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" width="45" height="45" alt="SQL" title="SQL"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/pandas/pandas-original.svg" width="45" height="45" alt="Pandas" title="Pandas"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/numpy/numpy-original.svg" width="45" height="45" alt="NumPy" title="NumPy"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matplotlib/matplotlib-original.svg" width="45" height="45" alt="Matplotlib" title="Matplotlib"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/scikitlearn/scikitlearn-original.svg" width="45" height="45" alt="Scikit-learn" title="Scikit-learn"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jupyter/jupyter-original.svg" width="45" height="45" alt="Jupyter" title="Jupyter"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" width="45" height="45" alt="Git" title="Git"/>&nbsp;&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" width="45" height="45" alt="GitHub" title="GitHub"/>
+</p>
 
-🌱 **Currently learning:** Machine Learning, Deep Learning, NLP and Generative AI
+<p align="center">
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
+</p>
+
+**Machine Learning:** Regression · Classification · Clustering
+
+🌱 **Currently learning:** Machine Learning and Deep Learning
 
 ## 🏆 Certifications & Achievements
 
@@ -39,6 +56,9 @@ I’m a BSc Statistics student learning Data Science at Luminar Technolab. I enj
 
 ## 📫 Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/vishnudasak/) · [GitHub](https://github.com/das-11)
+<a href="https://www.linkedin.com/in/vishnudasak/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
+<a href="https://github.com/das-11"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 *Learning by doing, improving with every project.*
+
+
